@@ -370,3 +370,11 @@ curl -X POST http://localhost:3000/example \
   -H "Content-Type: application/json" \
   -d '{"foo": "bar", "bar": "baz"}'
 ```
+
+## Future work
+- [ ] Github actions / automatic CI/CD pipelines
+- [ ] Observability / queryable logs
+- [ ] Alerts module
+- [ ] Authentication module supporting 2FA and OAuth
+- [ ] Role based access
+- [ ] Admin module
